@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{45beed94-200a-440a-a518-07ffc1984a7c}</ProjectGuid>
+    <RootNamespace>StealOfDragon</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>"プロジェクトに追加すべきファイル_VC用"</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>"プロジェクトに追加すべきファイル_VC用"</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>"プロジェクトに追加すべきファイル_VC用"</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>"プロジェクトに追加すべきファイル_VC用"</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>"プロジェクトに追加すべきファイル_VC用"</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>"プロジェクトに追加すべきファイル_VC用"</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>"プロジェクトに追加すべきファイル_VC用"</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>"プロジェクトに追加すべきファイル_VC用"</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="CardEffect.cpp" />
+    <ClCompile Include="DrawScreen.cpp" />
+    <ClCompile Include="InGame.cpp" />
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="MAPEffect.cpp" />
+    <ClCompile Include="Shop.cpp" />
+    <ClCompile Include="SpecialEffect.cpp" />
+    <ClCompile Include="Tresure.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DrawScreen.h" />
+    <ClInclude Include="InGame.h" />
+    <ClInclude Include="MAPEffect.h" />
+    <ClInclude Include="project.h" />
+    <ClInclude Include="Shop.h" />
+    <ClInclude Include="SpecialEffect.h" />
+    <ClInclude Include="Treasure.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Material\AttackIcon.png" />
+    <Image Include="Material\Battle.png" />
+    <Image Include="Material\BattleBottom.png" />
+    <Image Include="Material\Berserker.png" />
+    <Image Include="Material\BlackBox.png" />
+    <Image Include="Material\Break.png" />
+    <Image Include="Material\CanFastEscape.png" />
+    <Image Include="Material\CantEscapeWar.png" />
+    <Image Include="Material\caption.png" />
+    <Image Include="Material\Carsol.png" />
+    <Image Include="Material\ClickEffect.png" />
+    <Image Include="Material\coin.png" />
+    <Image Include="Material\dragon.png" />
+    <Image Include="Material\EnemyHP.png" />
+    <Image Include="Material\fire1.png" />
+    <Image Include="Material\fire2.png" />
+    <Image Include="Material\fire3.png" />
+    <Image Include="Material\fire4.png" />
+    <Image Include="Material\fire5.png" />
+    <Image Include="Material\flame.png" />
+    <Image Include="Material\Goesberserk.png" />
+    <Image Include="Material\GoldSword.png" />
+    <Image Include="Material\Hatena.png" />
+    <Image Include="Material\HeroSword.png" />
+    <Image Include="Material\HighScore.png" />
+    <Image Include="Material\HP\HP1.png" />
+    <Image Include="Material\HP\HP2.png" />
+    <Image Include="Material\HP\HP3.png" />
+    <Image Include="Material\HP\HP4.png" />
+    <Image Include="Material\HP\HP5.png" />
+    <Image Include="Material\HP\HP6.png" />
+    <Image Include="Material\HP\HP7.png" />
+    <Image Include="Material\HP\HP8.png" />
+    <Image Include="Material\HP\HP9.png" />
+    <Image Include="Material\message.png" />
+    <Image Include="Material\Mining.png" />
+    <Image Include="Material\MoveDown.png" />
+    <Image Include="Material\MoveIcon.png" />
+    <Image Include="Material\MoveLeft.png" />
+    <Image Include="Material\MoveRight.png" />
+    <Image Include="Material\MoveUp.png" />
+    <Image Include="Material\NextOne.png" />
+    <Image Include="Material\Not.png" />
+    <Image Include="Material\OK.png" />
+    <Image Include="Material\PauseBottom1.png" />
+    <Image Include="Material\PauseBottom2.png" />
+    <Image Include="Material\PauseBottom3.png" />
+    <Image Include="Material\result.png" />
+    <Image Include="Material\Run.png" />
+    <Image Include="Material\ScoreIcon\ScoreA.png" />
+    <Image Include="Material\ScoreIcon\ScoreB.png" />
+    <Image Include="Material\ScoreIcon\ScoreC.png" />
+    <Image Include="Material\ScoreIcon\ScoreS.png" />
+    <Image Include="Material\scroll.png" />
+    <Image Include="Material\Shield.png" />
+    <Image Include="Material\Shop.png" />
+    <Image Include="Material\ShopBackGround.png" />
+    <Image Include="Material\ShopBuy.png" />
+    <Image Include="Material\ShopSell.png" />
+    <Image Include="Material\shout.png" />
+    <Image Include="Material\sky.jpg" />
+    <Image Include="Material\StartBottom.png" />
+    <Image Include="Material\Sword.png" />
+    <Image Include="Material\Title.jpg" />
+    <Image Include="Material\TresureBrooch.png" />
+    <Image Include="Material\TresureJewelry.png" />
+    <Image Include="Material\TresureKing.png" />
+    <Image Include="Material\TresureSkull.png" />
+    <Image Include="Material\Way.png" />
+    <Image Include="Material\window.png" />
+    <Image Include="Material\Work.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Material\AttackPlayer.mv1" />
+    <None Include="Material\BattleFiled.mv1" />
+    <None Include="Material\Cave.mv1" />
+    <None Include="Material\chest_close.mv1" />
+    <None Include="Material\chest_open.mv1" />
+    <None Include="Material\Dragon.mv1" />
+    <None Include="Material\FBM\Blocker.fbm\Blocker.mv1" />
+    <None Include="Material\FBM\Deathworm.mv1" />
+    <None Include="Material\FBM\Fish.mv1" />
+    <None Include="Material\FBM\Jack.mv1" />
+    <None Include="Material\FBM\MiniDora.mv1" />
+    <None Include="Material\FBM\Tubomi.fbm\Tubomi.mv1" />
+    <None Include="Material\goblin.mv1" />
+    <None Include="Material\HighScoreScene.mv1" />
+    <None Include="Material\Map.mv1" />
+    <None Include="Material\PACKER.mv1" />
+    <None Include="Material\Running.mv1" />
+    <None Include="Material\Sitting.mv1" />
+    <None Include="Material\stonegolem.mv1" />
+    <None Include="Material\Thinking.mv1" />
+    <None Include="Material\Title.mv1" />
+    <None Include="Material\WalkingPlayer.mv1" />
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="Material\craftmincho.otf" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

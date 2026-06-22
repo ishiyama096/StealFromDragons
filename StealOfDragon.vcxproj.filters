@@ -1,0 +1,369 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル\Card">
+      <UniqueIdentifier>{043ba799-47e9-4f08-8f1e-69b93d36f07a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="リソース ファイル\Icon">
+      <UniqueIdentifier>{b33fbc41-a31b-46f3-a61c-449ac65aa2b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="リソース ファイル\Icon\Sound">
+      <UniqueIdentifier>{620ab52f-52d2-4cb5-9881-53f6a14f5b30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="リソース ファイル\Icon\HP">
+      <UniqueIdentifier>{2767e35a-0c8b-4556-9bb8-a104eefb646a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="リソース ファイル\Model">
+      <UniqueIdentifier>{72023d86-95af-4e20-baba-0097cc32f37a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="InGame.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="CardEffect.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="DrawScreen.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="SpecialEffect.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Tresure.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="MAPEffect.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Shop.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="project.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="InGame.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="DrawScreen.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="SpecialEffect.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Treasure.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="MAPEffect.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Shop.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Material\Title.jpg">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\TresureJewelry.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\TresureKing.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\ClickEffect.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\BattleBottom.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\Battle.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\Break.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\CantEscapeWar.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\CanFastEscape.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\Mining.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\GoldSword.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\NextOne.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\Run.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\Shield.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\Sword.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\Way.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\Work.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\Shop.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\dragon.png">
+      <Filter>リソース ファイル\Icon\Sound</Filter>
+    </Image>
+    <Image Include="Material\fire1.png">
+      <Filter>リソース ファイル\Icon\Sound</Filter>
+    </Image>
+    <Image Include="Material\fire2.png">
+      <Filter>リソース ファイル\Icon\Sound</Filter>
+    </Image>
+    <Image Include="Material\fire3.png">
+      <Filter>リソース ファイル\Icon\Sound</Filter>
+    </Image>
+    <Image Include="Material\fire4.png">
+      <Filter>リソース ファイル\Icon\Sound</Filter>
+    </Image>
+    <Image Include="Material\fire5.png">
+      <Filter>リソース ファイル\Icon\Sound</Filter>
+    </Image>
+    <Image Include="Material\HP\HP1.png">
+      <Filter>リソース ファイル\Icon\HP</Filter>
+    </Image>
+    <Image Include="Material\HP\HP2.png">
+      <Filter>リソース ファイル\Icon\HP</Filter>
+    </Image>
+    <Image Include="Material\HP\HP3.png">
+      <Filter>リソース ファイル\Icon\HP</Filter>
+    </Image>
+    <Image Include="Material\HP\HP4.png">
+      <Filter>リソース ファイル\Icon\HP</Filter>
+    </Image>
+    <Image Include="Material\HP\HP5.png">
+      <Filter>リソース ファイル\Icon\HP</Filter>
+    </Image>
+    <Image Include="Material\HP\HP6.png">
+      <Filter>リソース ファイル\Icon\HP</Filter>
+    </Image>
+    <Image Include="Material\HP\HP7.png">
+      <Filter>リソース ファイル\Icon\HP</Filter>
+    </Image>
+    <Image Include="Material\HP\HP8.png">
+      <Filter>リソース ファイル\Icon\HP</Filter>
+    </Image>
+    <Image Include="Material\HP\HP9.png">
+      <Filter>リソース ファイル\Icon\HP</Filter>
+    </Image>
+    <Image Include="Material\HighScore.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\StartBottom.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\message.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\ShopBackGround.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\ShopBuy.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\ShopSell.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\TresureSkull.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\TresureBrooch.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\BlackBox.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\MoveIcon.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\AttackIcon.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\shout.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\Berserker.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\caption.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\flame.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\Hatena.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\coin.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\HeroSword.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\Goesberserk.png">
+      <Filter>リソース ファイル\Card</Filter>
+    </Image>
+    <Image Include="Material\PauseBottom1.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\PauseBottom2.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\PauseBottom3.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\scroll.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\result.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\ScoreIcon\ScoreS.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\ScoreIcon\ScoreC.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\ScoreIcon\ScoreB.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\ScoreIcon\ScoreA.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\EnemyHP.png">
+      <Filter>リソース ファイル\Icon\HP</Filter>
+    </Image>
+    <Image Include="Material\Carsol.png">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+    <Image Include="Material\window.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\OK.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\Not.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\MoveRight.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\MoveDown.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\MoveLeft.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\MoveUp.png">
+      <Filter>リソース ファイル\Icon</Filter>
+    </Image>
+    <Image Include="Material\sky.jpg">
+      <Filter>リソース ファイル</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Material\AttackPlayer.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\BattleFiled.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\goblin.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\Map.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\PACKER.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\stonegolem.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\WalkingPlayer.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\Title.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\Running.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\HighScoreScene.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\Sitting.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\chest_close.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\chest_open.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\Thinking.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\FBM\Blocker.fbm\Blocker.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\FBM\Tubomi.fbm\Tubomi.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\Dragon.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\FBM\Deathworm.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\FBM\MiniDora.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\FBM\Jack.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\FBM\Fish.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+    <None Include="Material\Cave.mv1">
+      <Filter>リソース ファイル\Model</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="Material\craftmincho.otf">
+      <Filter>リソース ファイル</Filter>
+    </Font>
+  </ItemGroup>
+</Project>
